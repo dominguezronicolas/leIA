@@ -2,3 +2,4 @@
 input=¿que quieres hacer hoy?
 print("dormir")
 klkklkkk
+nico aprende a hacerlo
