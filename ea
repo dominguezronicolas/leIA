@@ -1,1 +1,3 @@
 #OndiÑAS_VEÑEN
+input=¿que quieres hacer hoy?
+print("dormir")
